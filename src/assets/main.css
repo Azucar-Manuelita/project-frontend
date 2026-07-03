@@ -1,0 +1,17 @@
+@import './base.css';
+
+:root {
+  --bg-navbar: #1fe069; /* Fondo verde oscuro */
+  --bg-color: #000000;
+  --text-color: #ffffff;
+  --text-color-alternate: #000000;
+  --accent-green: #138f32; /* Verde neón tipo consola */
+  --soft-green: #0e2e1a;   /* Fondo verde oscuro */
+  --accent-red: #ff0000;   /* Rojo neón tipo consola */
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Courier New', monospace; /* Estilo terminal */
+}
